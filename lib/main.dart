@@ -3,11 +3,22 @@ import 'package:flutter/material.dart';
 import 'package:encrypt/encrypt.dart' as encrypt;
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:logger/logger.dart';
+import 'package:flutter_test/flutter_test.dart';
+
 
 // Fungsi main yang menjalankan aplikasi
 void main() {
   runApp(const MyApp());
 }
+// void main() {
+//   testWidgets('Sign In screen smoke test', (WidgetTester tester) async {
+//     // Build our app and trigger a frame.
+//     await tester.pumpWidget(const MyApp());
+//
+//     // Verify that Sign In title and button exist.
+//     expect(find.text('Sign In'), findsNWidgets(2)); // AppBar title & Button text
+//   });
+// }
 
 // Kelas MyApp, merupakan tampilan awal aplikasi
 class MyApp extends StatelessWidget {
